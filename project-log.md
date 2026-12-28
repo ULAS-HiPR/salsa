@@ -30,3 +30,12 @@ preserves how it changes.
   panel (D-21Nov.4); the arm-switch headers (D-21Nov.12); the umbilical's
   Churro end, J801 (D-22Nov.6); the PROP and ACT branches retry after a fault
   and limit at 19.4 A minimum (D-22Nov.4), whichever of these applies here.
+
+## 28 December 2026: 2S straight from the pack, and new dates
+
+- The page still said 6S through Churro. Since 14 December the ACT feed leaves the 2S actuator pack through its own
+  fuse and Salsa's arm key, in the harness (Ogma2 D-14Dec.5, D-14Dec.10).
+- Salsa's connector is sized for 40 A, for the lab's 80 W solenoids (Ogma2 D-28Dec.1).
+- New open question: whether both solenoids can open at once (O-7).
+- The timeline now matches the avionics page on Notion: schematics reviewed by 5 January, boards laid out by
+  19 January, design review on 2 February, order on 15 February, boards in hand around 8 March.

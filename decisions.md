@@ -31,6 +31,7 @@ Decisions about the core that bind Salsa live in [Ogma2's decisions](https://git
 | O-4 | Loads and the loop; what the magnetometer must deliver | Radion |  |
 | O-5 | The quantum magnetometer payload sits close by | Arnav |  |
 | O-6 | The drogue joint must sit above the module | James |  |
+| O-7 | Can both RCS solenoids open at once? The pipes allow it, and nothing on Salsa stops it yet | Nooner | Proposed: one at a time, held by hardware. One line picks the valve, one opens it, and a logic gate joins them. The feed then peaks at 27 A instead of 38 A, and the boost is half the size (Ogma2 D-28Dec.1). Radion says whether the loop ever needs both |
 
 ## Replaced
 

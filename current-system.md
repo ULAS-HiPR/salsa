@@ -28,7 +28,7 @@ owner's agreement and a row in both repositories.
 | With | What | Ogma2 decision |
 | --- | --- | --- |
 | Burrito | CAN bus 2 only, on Burrito's flight MCU FDCAN2: Gecko 3-way, 500 kbit/s Classical CAN, fixed resistors at both ends. Burrito sends Safe, Active or Abort with a counter at 10–20 Hz; a stale message counts as Safe. Slow flight state goes out, health comes back. Burrito gives permission, never commands; the loop runs on Salsa. | [D-5Nov.3](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md), [D-5Nov.2](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md) |
-| Churro | Power from Churro's ACT branch off the 6S actuator pack, with Salsa's arm key in series. Salsa converts to its actuators' voltages itself. | [D-21Nov.1](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md) |
+| 2S actuator pack | 6.0–8.4 V on the ACT feed, through a 25 A time-delay fuse at the pack and Salsa's arm key, in the harness. It doesn't pass through Churro, and nothing on Churro switches it. The servos run straight off it; a 24 V solenoid needs a boost on Salsa. Salsa's connector carries 40 A: with the lab's solenoids the feed peaks at 27 A with one opening and 38 A with both (calculated). Salsa reports "servo supply OK" in its CAN health message. | [D-14Dec.5](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md), [D-14Dec.10](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md), [D-14Dec.12](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md), [D-14Dec.13](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md), [D-28Dec.1](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md) |
 | Access panel | Arm key at the panel. One USB-C, kept at the av-bay, never used on the rail; no firmware over CAN. | [D-19Nov.9](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md), [D-21Nov.4](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md) |
 
 ## Also known
@@ -52,10 +52,12 @@ LV-0650–0700, active control: allowed uses only; stable with the actuators loc
 | Milestone | Date |
 | --- | --- |
 | Requirements captured | 14 December 2026 |
-| Schematics reviewed | 28 December 2026 |
-| PCBs laid out and ordered | 11 January 2027 |
-| Boards in hand | 1 February 2027 |
-| Testing, firmware and integration | from 1 February 2027 |
+| Schematics reviewed | 5 January 2027 |
+| PCBs laid out | 19 January 2027 |
+| Design review | 2 February 2027 |
+| PCBs ordered | 15 February 2027 |
+| Boards in hand | 8 March 2027 |
+| Testing, firmware and integration | from 8 March 2027 |
 | All electronics on one table | 3 weeks before the integrated vehicle |
 
 From the [Electronics page](https://app.notion.com/p/3c8cc5f72fe28092aaf7dc3baacb4f67)'s avionics timeline.
