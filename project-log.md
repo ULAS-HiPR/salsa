@@ -39,3 +39,19 @@ preserves how it changes.
 - New open question: whether both solenoids can open at once (O-7).
 - The timeline now matches the avionics page on Notion: schematics reviewed by 5 January, boards laid out by
   19 January, design review on 2 February, order on 15 February, boards in hand around 8 March.
+
+## 31 December 2026: a faster processor is proposed (D-31Dec.1)
+
+- Radion's control code works in doubles, and the STM32H563 only does singles in hardware. Proposed: the STM32H743VIT6,
+  on a sheet of its own, because about a third of its pins differ from the H563's.
+- The STM32H723VGT6 has the same 100 pins, so one sheet takes either. Which one is soldered can wait for the order.
+- Drafted for Nooner. He decides.
+
+## 1 January 2027: six sensors on the cold gas are proposed (D-31Dec.2)
+
+- Radion asked for them on 31 December: a pressure and a temperature sensor on the tank, and one of each before each of
+  the two valves. In November it was two pressure sensors for the flight, and more on the ground.
+- Checked against ST's pin data: with them Salsa needs 63 pins, and they fit on the H743 and on the H723. All 16 of the
+  chip's analogue inputs are then taken.
+- Seán, 1 January: Claude draws Salsa's MCU sheet, and Nooner checks it. It fits both chips, so it doesn't wait for D-31Dec.1.
+- Drafted for Nooner. He decides.

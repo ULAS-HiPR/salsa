@@ -1,6 +1,6 @@
 # Salsa current system
 
-Updated 22 November 2026. Decisions live in [decisions.md](decisions.md); this file states
+Updated 1 January 2027. Decisions live in [decisions.md](decisions.md); this file states
 what is true now. Nothing is designed, built or flown yet.
 
 Owner: Nooner (Seán Noone). Helpers: Anav, Richard. Next milestone: Requirements captured by 14 Dec.
@@ -33,6 +33,8 @@ owner's agreement and a row in both repositories.
 
 ## Also known
 
+- Proposed: an STM32H743VIT6 on an MCU sheet of its own ([D-31Dec.1](decisions.md#proposed)). The circuits it shares with the other boards come from [shared-circuits](https://github.com/ULAS-HiPR/shared-circuits).
+- Proposed: three pressure and three temperature sensors on the cold gas, one of each on the tank and before each valve ([D-31Dec.2](decisions.md#proposed)).
 - Rules for closed-loop actuator nodes stand from [D-2Nov.8](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md) (its pack clause replaced by D-21Nov.1).
 
 ## External rules
