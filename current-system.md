@@ -33,7 +33,7 @@ owner's agreement and a row in both repositories.
 
 ## Also known
 
-- Proposed: an STM32H743VIT6 on an MCU sheet of its own ([D-31Dec.1](decisions.md#proposed)). The circuits it shares with the other boards come from [shared-circuits](https://github.com/ULAS-HiPR/shared-circuits).
+- Proposed: an STM32H743VIT6 on an MCU sheet of its own ([D-31Dec.1](decisions.md#proposed)). A [draft of that sheet](hardware/salsa/subcircuits/mcu/) waits for Nooner's check. The circuits it shares with the other boards come from [shared-circuits](https://github.com/ULAS-HiPR/shared-circuits).
 - Proposed: three pressure and three temperature sensors on the cold gas, one of each on the tank and before each valve ([D-31Dec.2](decisions.md#proposed)).
 - Rules for closed-loop actuator nodes stand from [D-2Nov.8](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md) (its pack clause replaced by D-21Nov.1).
 
@@ -66,5 +66,5 @@ From the [Electronics page](https://app.notion.com/p/3c8cc5f72fe28092aaf7dc3baac
 
 ## State
 
-Repository created 22 November 2026. No requirements, schematic, layout or
-firmware yet. Open questions are in [decisions.md](decisions.md#open).
+Repository created 22 November 2026. The MCU sheet is a draft. No requirements,
+other sheets, layout or firmware yet. Open questions are in [decisions.md](decisions.md#open).
