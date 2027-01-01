@@ -55,3 +55,15 @@ preserves how it changes.
   chip's analogue inputs are then taken.
 - Seán, 1 January: Claude draws Salsa's MCU sheet, and Nooner checks it. It fits both chips, so it doesn't wait for D-31Dec.1.
 - Drafted for Nooner. He decides.
+
+## 1 January 2027: the MCU sheet is drafted
+
+- Drawn by Claude in [hardware/salsa/subcircuits/mcu](hardware/salsa/subcircuits/mcu/): the STM32H743VIT6 with its
+  supplies, clocks, reset, debug and USB-C. 54 signals leave the sheet, the six sensors of D-31Dec.2 included. It uses 64
+  pins, one more than the entry above counted, and 18 are spare. The STM32H723VGT6 fits the same pads.
+- Found on the way: PA4 and PA5 can't take any current from a clamp, in either direction. They have two signals that
+  never leave the board, the 3.0 V reference and the 24 V reading.
+- The analogue inputs take 3.6 V at most, 4.0 V in a fault, the 5 V pins too while the ADC uses them. In a fault 06-pt
+  lets its pin reach about 4 V, so it needs a lower clamp here.
+- Checked with KiCad 9 and against ST's data for both chips. Not opened in KiCad 10 yet, and nothing is built.
+- The valves, the path to neutral and what comes back from the servos only have pins kept for them. Nooner designs them.
